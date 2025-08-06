@@ -1,0 +1,170 @@
+.headerContainer{
+    width: 100%;
+    padding: 1rem 5%;
+    margin-right: auto;
+    margin-left: auto;
+    
+    .headerWrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+      }
+      
+      .logoNav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+      
+        @media (min-width: 768px) {
+          width: 50%;
+        }
+      }
+      
+      .navMenu {
+        display: none;
+      
+        @media (min-width: 768px) {
+          display: block;
+          min-width: 66%;
+        }
+      
+        ul {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          list-style: none;
+          padding: 0;
+          margin: 0;
+      
+          li a {
+            position: relative;
+            font-size: 1rem;
+            text-decoration: none;
+            color: black;
+            font-weight: normal;
+      
+            &.active {
+              font-weight: bold;
+              border-bottom: 2px solid #1A385A;
+              color: #1A385A;
+              padding-bottom: 0.25rem;
+            }
+      
+            &:hover {
+              color: #1A385A;
+            }
+      
+            .hoverLine {
+              position: absolute;
+              bottom: -5px;
+              left: 50%;
+              transform: translateX(-50%);
+              width: 0;
+              height: 2px;
+              background-color: #1A385A;
+              transition: width 0.3s ease-in-out;
+            }
+      
+            &:hover .hoverLine {
+              width: 100%;
+            }
+          }
+        }
+      }
+      
+      .desktopButtons {
+        display: none;
+      
+        @media (min-width: 768px) {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
+      }
+      
+      .mobileMenuToggle {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      
+        @media (min-width: 768px) {
+          display: none;
+        }
+      
+        button {
+          color: #1A385A;
+          background: none;
+          border: none;
+        }
+      }
+      
+      .drawerMenu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 16rem;
+        height: 100%;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease-in-out;
+        z-index: 999;
+        padding: 1.75rem 0.625rem;
+      
+        &.closed {
+          transform: translateX(100%);
+        }
+      
+        &.open {
+          transform: translateX(0%);
+        }
+      
+        .drawerHeader {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 1rem;
+        }
+
+        .drawerButtons {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+          
+            button {
+              width: 100%;
+            }
+          
+            button:not(:has(span)) {
+              justify-content: center;
+            }
+        }
+          
+      
+        ul {
+          list-style: none;
+          padding: 1rem;
+      
+          li {
+            margin-bottom: 1rem;
+      
+            a {
+              text-decoration: none;
+              color: black;
+      
+              &.active {
+                font-weight: bold;
+                color: #1A385A;
+              }
+      
+              &:hover {
+                color: #1A385A;
+                font-weight: bold;
+              }
+            }
+          }
+        }
+      }
+      
+}

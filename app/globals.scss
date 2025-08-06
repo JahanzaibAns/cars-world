@@ -1,0 +1,55 @@
+@use './index.css' as *;
+@use "./styles/main.scss" as *; 
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+    --primary: '#0F172A',
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+}
+
+.themeContainer {
+    width: 100%;
+    padding-right: 5%;
+    padding-left: 5%;
+    margin-right: auto;
+    margin-left: auto;
+}
+.swiper-pagination-bullet-custom {
+  width: 12px;
+  height: 12px;
+  background: #d1d5db;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.swiper-pagination-bullet-active-custom {
+  background: #1A385A;
+  transform: scale(1.2);
+  width: 46px;
+  height: 10px;
+  border-radius: 50px;
+}
+.swiper-pagination-bullet-custom:hover {
+  background: #9ca3af;
+}
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 2s ease-in-out infinite;
+}
