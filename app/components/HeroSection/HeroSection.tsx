@@ -22,7 +22,7 @@ const HeroSection = () => {
                     Leave the stress behind. Our local experts will share insider tips, budget-friendly hotel options, and advice to make your trip unforgettable. From hidden gems to must-see experiences, we’ve got you covered.
                 </p>
                 <p className="text-base sm:text-lg font-medium mb-8">
-                    Get your questions answered with a free chat with our AI agent.
+                    Get your questions answered with a free chat with our AI agent. Testing 
                 </p>
                 <Link href="#">
                     <Button type="button" variant="heroBtn">
